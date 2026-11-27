@@ -1,0 +1,98 @@
+{
+ "drawing": "Consoles/1990-1999/96002 - CFNY/1996 - 96002-01-001 - CFNY SYSTEM INTERCONNECT - ISS 1.jpg",
+ "version": 1,
+ "trace": "_traces/7448dff52a29218a.svg",
+ "sheet": {
+  "number": "B 96002-01-001",
+  "title": "CFNY / SYSTEM / INTERCONNECT",
+  "dtype": "01",
+  "type": "functional",
+  "size": "B",
+  "size_assumed": false,
+  "rotate": 0,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [13.4, 26.1, 431.8, 298.6],
+ "outlines": {
+  "line": {"rings": 53, "straight": {"n": 909, "mm": 3686.1}, "curved": {"n": 52, "mm": 85.7}},
+  "text": {"rings": 167, "straight": {"n": 1144, "mm": 1228.1}, "curved": {"n": 330, "mm": 480.9}},
+  "tb": {"rings": 33, "straight": {"n": 191, "mm": 370.3}, "curved": {"n": 7, "mm": 8.7}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 112, "straight": {"n": 132, "mm": 824.8}, "curved": {"n": 3, "mm": 2.2}},
+   "text": {"paths": 1084, "straight": {"n": 1380, "mm": 870.6}, "curved": {"n": 0, "mm": 0.0}},
+   "tb": {"paths": 70, "straight": {"n": 91, "mm": 468.8}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 20,
+  "orientation": {"horizontal": {"n": 432, "mm": 971.9}, "vertical": {"n": 388, "mm": 485.8}, "diagonal": {"n": 783, "mm": 706.4}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [{"c": [429.4, 289.9], "r": 0.8, "kind": "arc", "span": 164, "from": ["centre line"], "start": 319}],
+ "boxes": [
+  {"mm": [80.7, 199.3, 196.3, 247.4], "w": 115.5, "h": 48.1, "from": "block", "words": ["CONSOLE"]},
+  {"mm": [111.0, 135.8, 165.6, 150.7], "w": 54.6, "h": 14.9, "from": "block", "words": ["TURRET INTERFACE"]},
+  {"mm": [80.7, 38.2, 112.7, 53.1], "w": 32.0, "h": 14.9, "from": "block", "words": ["TURRET"]},
+  {"mm": [145.1, 38.0, 176.8, 52.7], "w": 31.7, "h": 14.7, "from": "block", "words": ["TURRET 2"]},
+  {"mm": [217.6, 38.0, 249.4, 52.7], "w": 31.7, "h": 14.7, "from": "block", "words": ["TURRET"]}
+ ],
+ "text": {
+  "words": 17,
+  "lines": [
+   {"mm": [130.4, 221.9, 147.0, 226.3], "text": "CONSOLE"},
+   {"mm": [171.4, 177.0, 197.3, 182.6], "text": "BY WBS(1OFT)"},
+   {"mm": [222.6, 153.9, 235.1, 158.3], "text": "(25FT)"},
+   {"mm": [120.7, 141.0, 156.3, 145.8], "text": "TURRET INTERFACE"},
+   {"mm": [100.6, 85.9, 136.2, 90.2], "text": "STUDIO WALLPLATE"},
+   {"mm": [236.6, 85.3, 281.5, 89.6], "text": "NEWS RoOM WALLPLATE"},
+   {"mm": [328.4, 50.7, 344.6, 55.1], "text": "WBS"},
+   {"mm": [348.5, 50.7, 377.0, 55.5], "text": "WARD-BECK"},
+   {"mm": [378.7, 51.4, 400.7, 55.7], "text": "SYSTEMS"},
+   {"mm": [87.7, 43.2, 102.3, 48.0], "text": "TURRET"},
+   {"mm": [152.0, 43.2, 170.8, 47.5], "text": "TURRET 2"},
+   {"mm": [224.8, 43.2, 238.8, 47.5], "text": "TURRET"},
+   {"mm": [357.5, 43.6, 368.3, 47.9], "text": "CFNY"},
+   {"mm": [354.9, 38.4, 370.5, 42.7], "text": "SYSTEM"},
+   {"mm": [348.5, 33.5, 377.0, 37.8], "text": "INTERCONNECT"},
+   {"mm": [329.2, 26.3, 354.5, 30.7], "text": "96002-01-001"},
+   {"mm": [388.4, 26.3, 395.3, 30.7], "text": "ISS_"}
+  ]
+ },
+ "title_block": {
+  "mm": [162.7, 44.6, 409.4, 188.6],
+  "from": "title-block words (training set)",
+  "text": ["BY WBS(1OFT)", "(25FT)", "NEWS RoOM WALLPLATE", "WBS", "WARD-BECK", "SYSTEMS", "TURRET", "CFNY"]
+ },
+ "dots": [],
+ "nets": {
+  "groups": 9,
+  "wire_runs": 57,
+  "dotted_junctions": 0,
+  "note": "first pass: horizontal / vertical centre-line runs of 0.8 mm or more, joined end to end; groups under 5 mm left out; components (diagonal or curved ink) separate groups; labels are OCR words within 5 mm of a free end; long straight lines along the frame left out",
+  "list": [
+   {"mm": 100.0, "runs": 5, "ends": 2, "bbox": [14.9, 282.2, 116.6, 282.2], "labels": []},
+   {"mm": 83.1, "runs": 7, "ends": 4, "bbox": [124.4, 53.1, 160.8, 81.4], "labels": ["STUDIO WALLPLATE", "TURRET 2"]},
+   {"mm": 80.7, "runs": 3, "ends": 3, "bbox": [124.1, 82.9, 152.9, 135.8], "labels": ["TURRET INTERFACE", "STUDIO WALLPLATE"]},
+   {"mm": 48.4, "runs": 1, "ends": 2, "bbox": [138.2, 150.9, 138.4, 199.3], "labels": ["TURRET INTERFACE"]},
+   {"mm": 48.1, "runs": 2, "ends": 2, "bbox": [96.3, 53.1, 130.4, 67.4], "labels": ["TURRET"]},
+   {"mm": 26.1, "runs": 2, "ends": 2, "bbox": [117.2, 282.2, 143.8, 282.2], "labels": []},
+   {"mm": 23.1, "runs": 2, "ends": 2, "bbox": [151.6, 124.1, 163.7, 135.6], "labels": ["TURRET INTERFACE"]},
+   {"mm": 6.0, "runs": 2, "ends": 2, "bbox": [179.0, 282.2, 185.5, 282.2], "labels": []},
+   {"mm": 5.8, "runs": 2, "ends": 2, "bbox": [369.8, 282.0, 376.1, 282.0], "labels": []}
+  ]
+ },
+ "summary": [
+  "- **Sheet:** functional B 96002-01-001, size B 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px)",
+  "- **Ink extent:** 13–432 mm across, 26–299 mm up",
+  "- **Outlines:** line 53 rings, 909 straight (3,686 mm) / 52 curved (85.7 mm); text 167 rings, 1,144 straight (1,228 mm) / 330 curved (481 mm); tb 33 rings, 191 straight (370 mm) / 7 curved (8.7 mm)",
+  "- **Centre lines:** 1,266 paths (20 closed); straight 2,164 mm, curved 2.2 mm; horizontal 972 mm, vertical 486 mm, diagonal 706 mm",
+  "- **Circles and arcs:** 0 circles, 1 arcs",
+  "- **Closed boxes:** 5; named: CONSOLE; TURRET INTERFACE; TURRET; TURRET 2; TURRET",
+  "- **Words (OCR):** 17 in 17 lines: CONSOLE · BY WBS(1OFT) · (25FT) · TURRET INTERFACE · STUDIO WALLPLATE · NEWS RoOM WALLPLATE · WBS · WARD-BECK · SYSTEMS · TURRET · TURRET 2 · TURRET",
+  "- **Title block:** (163, 45)–(409, 189) mm: BY WBS(1OFT) · (25FT) · NEWS RoOM WALLPLATE · WBS · WARD-BECK · SYSTEMS · TURRET · CFNY",
+  "- **Wiring (first pass):** 9 connected wire groups from 57 runs; labelled ends: 83 mm → STUDIO WALLPLATE, TURRET 2; 81 mm → TURRET INTERFACE, STUDIO WALLPLATE; 48 mm → TURRET INTERFACE; 48 mm → TURRET; 23 mm → TURRET INTERFACE"
+ ]
+}
